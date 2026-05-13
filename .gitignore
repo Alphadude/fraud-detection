@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# System/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Large Binaries/Apps
+Docker.app/
+bin/
+share/
+*.tgz
+*.dmg
+*.tar.gz
+
+# Data
+large_dataset.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
